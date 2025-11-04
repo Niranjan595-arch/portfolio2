@@ -1,0 +1,98 @@
+*{
+    margin: 0px;
+    margin: 0px;
+}
+
+body{
+    background-color: black;
+    color: wheat;
+}
+
+header{
+    justify-content: space-between;
+    width: 96%;
+    height: 111px;
+    background-color: rgb(34, 29, 29);
+    margin: 28px;
+    border-radius: 70px;
+    display: flex;
+    align-items: center;
+    top: 10px;
+    position: sticky;
+    text-align: center;
+}
+
+header h1{
+    margin-left: 30px;
+}
+
+header, ul{
+    display: flex;
+    margin-right: 100px;
+    gap: 60px;
+    font-size: medium;
+}
+
+header li{
+    list-style: none;
+    text-decoration: none;
+    margin: 20px;
+}
+
+header a{
+    text-decoration: none;
+    font-size: larger;
+    color: beige;
+}
+
+
+.row{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 120px;
+    align-items: center;
+    margin-right: 200px;
+}
+
+img{
+    border-radius: 200px;
+    background-color: black;
+    border: 2px solid wheat;
+}
+span{
+    color: red;
+}
+
+.colum button{
+    margin-top: 20px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+.flex{
+    display: flex;
+    margin-top: 100px;
+    align-items: center;
+}
+
+p{
+    text-align: justify;
+    padding: 30px;
+}
+.abt,h2{
+    text-align: center;
+}
+
+.abt{
+    padding-right: 300px;
+    padding-top: 130px;
+}
+.image{
+    width: 510px;
+    border-radius: 100%;
+    border: none;
+}
+
+section{
+        height: 100vh;
+
+}

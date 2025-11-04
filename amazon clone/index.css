@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html,body{
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  color: white;
+}
+
+
+.main{
+  display: flex;
+  color: white;
+  position: relative;
+}
+header{
+  display: flex;
+  gap: 90px;
+}
+
+.main,ul,li,h1{
+  display: flex;
+  margin-top: 10px;
+}
+
+.list2{
+gap: 6px;
+margin-top: 10px;
+}
+
+ul,li{
+  margin-left: 60px;
+}
+
+.menu{
+  margin-top: 15px;
+  margin-left: 12px;
+}
+
+
+.cococola{
+  color: red;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.container{
+  position: absolute;
+  background-color: rgb(7, 2, 2);
+  width: 100%;
+  height: 700px;
+  margin-top: 200px;
+  display: flex;
+}
+
+.box{
+  height: 400px;
+  width: 35%;
+  margin-left: 20px;
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background-color: black;
+  
+}
+
+.box1{
+  height: 400px;
+  width: 30%;
+  background-color: black;
+}
+.box2{
+  height: 500px;
+  width: 35%;
+  background-color: black;
+}
+
+button{
+  background-color: red;
+  margin-top: 230px;
+  padding: 30px;
+  border-radius: 100%;
+  border: none;
+  color: white;
+  cursor: pointer;
+
+}
+p{
+  margin-top: 12px;
+  font-size: larger;
+  font-weight: bolder;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+img{
+  height: 440px;
+  border-radius: 40%;
+}
+
+
+
